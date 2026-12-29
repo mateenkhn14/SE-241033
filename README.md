@@ -1,30 +1,42 @@
-# DevOps Lecture 08 Assignment — SE-241033
+# DevOps Assignment – Lecture 08
 
-## Files
-- `app.js`: small Node.js HTTP application
-- `package.json`: project metadata and syntax-check script
-- `Dockerfile`: container image instructions
-- `.github/workflows/main.yml`: GitHub Actions CI/CD workflow
+**Registration Number:** SE-241033
 
-## Before pushing
-1. Create a public Docker Hub repository named `se-241033`.
-2. In GitHub repository Settings → Secrets and variables → Actions, add:
-   - `DOCKER_USERNAME`: your Docker Hub username
-   - `DOCKER_PASSWORD`: a Docker Hub access token (not your account password)
-3. Ensure your GitHub repository is named `SE-241033` and its default branch is `main`.
+## Project Overview
 
-## Important workflow behavior
-- Pushes to `main`: syntax check, Docker Hub login, extra check, build and push.
-- Pull requests targeting `main`: syntax check and extra check. Docker publishing is skipped for pull requests.
+This project was developed as part of my DevOps assignment. It is a basic Node.js application hosted on GitHub, with Docker support and an automated GitHub Actions workflow for CI/CD.
 
-## Suggested first push
+## Project Structure
+
+- **app.js:** Handles the main application functionality.
+- **package.json:** Stores project details, dependencies, and scripts.
+- **Dockerfile:** Defines the configuration required to build a Docker image.
+- **.github/workflows/main.yml:** Defines the GitHub Actions automation workflow.
+
+## Technologies and Tools
+
+- Node.js
+- Git and GitHub
+- Docker
+- GitHub Actions
+
+## Steps to Run the Application
+
+1. Make sure Node.js is installed on your computer.
+2. Open the project directory in Visual Studio Code.
+3. Launch the integrated terminal.
+4. Install the required dependencies:
+
 ```bash
-git init
-git add .
-git commit -m "Initial DevOps project"
-git branch -M main
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/SE-241033.git
-git push -u origin main
+npm install
 ```
 
-Replace `YOUR_GITHUB_USERNAME` with your actual GitHub username.
+5. Start the application:
+
+```bash
+node app.js
+```
+
+## GitHub Repository
+
+The project source code and related configuration files are maintained in my GitHub repository under the name **SE-241033**.
